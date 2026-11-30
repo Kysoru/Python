@@ -57,3 +57,71 @@ while True:
         else:
             print("Das kostet dann:", kosten, "€")
             print("Vielen Dank für ihren kauf bei Hendriks Pizza")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        versuche = 1
+        print(zahl)
+        eingabe = eingabe_raten()
+        while True:
+            if zahl > eingabe:
+                print("\nDie Zahl ist größer\n")
+                eingabe_raten()
+                versuche += 1       
+
+            if zahl < eingabe:
+                print("\nDie Zahl ist kleiner\n")
+                eingabe_raten()
+                versuche += 1
+            if zahl == eingabe:
+                print("\nGlückwunsch, die Zahl ist: " , zahl)
+                print("Anzahl Versuche: " , versuche)
+                break
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
